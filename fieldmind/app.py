@@ -16,13 +16,22 @@ from fieldmind.ingest import ingest_images, ingest_manuals
 from fieldmind.search import FusedResult, hybrid_text_search, multimodal_search, ollama_answer
 from fieldmind import store
 
+LOGO_CANDIDATES = [
+    _ROOT / "assets" / "logo.png",
+    _ROOT / "assets" / "logo.jpg",
+    _ROOT / "assets" / "logo.jpeg",
+]
+LOGO_PATH = next((p for p in LOGO_CANDIDATES if p.is_file()), None)
 
 st.set_page_config(
     page_title="FieldMind",
-    page_icon="",
+    page_icon=str(LOGO_PATH) if LOGO_PATH else "",
     layout="wide",
     initial_sidebar_state="expanded",
 )
+
+if LOGO_PATH:
+    st.image(str(LOGO_PATH), width=280)
 
 st.title("FieldMind")
 st.caption("Offline field maintenance: Actian VectorAI DB + dense + BM25 (RRF) + optional CLIP + local Ollama.")
