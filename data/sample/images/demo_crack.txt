@@ -1,0 +1,2 @@
+asset: hydrau_unit_h22
+visible crack pattern on painted surface; compare to case drain line stress failures P/N A7-VALVE bank

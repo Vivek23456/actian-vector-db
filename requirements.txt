@@ -1,0 +1,11 @@
+# Primary: pip install -e .  (see pyproject.toml)
+# Actian client (see hackathon Discord for exact index if not on public PyPI):
+actian-vectorai
+sentence-transformers>=2.6.0
+torch
+transformers>=4.36.0
+Pillow>=10.0.0
+numpy>=1.24.0
+rank-bm25>=0.2.2
+streamlit>=1.32.0
+httpx>=0.27.0

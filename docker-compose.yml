@@ -1,0 +1,14 @@
+# Actian VectorAI DB — use the image reference from the official hackathon quickstart (Discord).
+# Placeholder name; set VECTORAI_IMAGE or replace `image:` with the tag you were given.
+services:
+  vectorai:
+    image: ${VECTORAI_IMAGE:-actian/vectorai-db:latest}
+    ports:
+      - "${VECTORAI_GRPC_PORT:-50051}:50051"
+    # Persist data if your image supports a volume path (adjust per Actian docs):
+    # volumes:
+    #   - vectorai_data:/data
+    restart: unless-stopped
+
+# volumes:
+#   vectorai_data:

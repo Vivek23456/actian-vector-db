@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.pyc
+.env
+.mypy_cache/
+.ruff_cache/
+data/sample/.fieldmind_state.json
+data/sample/bm25_corpus.jsonl
+*.egg-info/
+dist/
+.DS_Store
